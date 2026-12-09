@@ -1,0 +1,11 @@
+Hotel Day Manager (Laravel)
+
+1. composer install
+2. Copy credentials into .env:
+   HOTEL_API_URL=https://ai-interview.azzurrohotels.com:3007/api/hotel/v1
+   HOTEL_API_KEY=your_key
+3. Start a day on the interview page
+4. php artisan hotel:run
+
+Dashboard: php artisan serve  →  http://127.0.0.1:8000
+Manual API: php artisan hotel:api rooms|bookings|events|assign|clean|repair|reply
